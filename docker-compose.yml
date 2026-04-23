@@ -1,0 +1,29 @@
+version: '3.9'
+
+services:
+  db:
+    image: postgres:15.3
+    container_name: quiosco-db
+    restart: always
+    environment:
+      - POSTGRES_USER=Raul
+      - POSTGRES_PASSWORD=GalletasMarias14
+      - POSTGRES_DB=quiosco_next
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./postgres:/var/lib/postgresql/data
+
+  # app:
+  #   build:
+  #     context: .
+  #     args:
+  #       DATABASE_URL: postgresql://Raul:GalletasMarias14@db:5432/quiosco_next
+  #   container_name: quiosco-app
+  #   restart: always
+  #   ports:
+  #     - "3000:3000"
+  #   depends_on:
+  #     - db
+  #   environment:
+  #     - DATABASE_URL=postgresql://Raul:GalletasMarias14@db:5432/quiosco_next
