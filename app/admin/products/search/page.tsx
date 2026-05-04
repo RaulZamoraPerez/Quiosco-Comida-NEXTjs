@@ -1,6 +1,8 @@
+import ProductSearchForm from '@/components/products/ProductSearchForm'
 import ProductTable from '@/components/products/ProductsTable'
 import Heading from '@/components/ui/Heading'
 import { prisma } from '@/src/lib/prisma'
+import Link from 'next/link'
 
 
 interface SearchPageProps {
@@ -35,9 +37,21 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
 
    <Heading >Resultados de búsqueda: {search}</Heading>
 
+   <div className="flex justify-end flex-col md:flex-row gap-5">
+           
+             
+           <ProductSearchForm />
+         </div>
+   {products.length === 0 ? (
+
+     <p className="text-center  mt-10 text-gray-500">No se encontraron productos para "{search}"</p>
+
+
+   ) : (  
    <ProductTable 
      products={products}
    />
+    )}
        
    </>
   )

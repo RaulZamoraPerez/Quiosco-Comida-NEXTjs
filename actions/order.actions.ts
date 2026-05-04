@@ -33,6 +33,9 @@ export async function createOrderAction(data: unknown) {
 }
 
 
+
+//ya no se usa samos en api de swr en app\admin\orders\api\route.ts
+//ahi se usa aqui ya no
 export async function getPendingOrders() : Promise< OrderWithProducts[]> {
   const orders = await prisma.order.findMany({
      where:{

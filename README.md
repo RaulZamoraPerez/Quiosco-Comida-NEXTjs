@@ -3,8 +3,16 @@
 
 > Una aplicación moderna y rápida de kiosco de café construida con Next.js 15, Prisma ORM y Tailwind CSS.
 
-![alt text](image-1.png)
+## Galería de Imágenes
 
+![image-1.png](image-1.png)
+![image.png](image.png)
+![image copy.png](image%20copy.png)
+![image copy 2.png](image%20copy%202.png)
+![image copy 3.png](image%20copy%203.png)
+![image copy 4.png](image%20copy%204.png)
+
+---
 
 ## Descripción
 
