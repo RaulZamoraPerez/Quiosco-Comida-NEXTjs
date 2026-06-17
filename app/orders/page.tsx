@@ -1,7 +1,7 @@
 "use client"// swr solo  en clinete
 
 import LatestOrderItem from "@/components/order/LatestOrderItem";
-import OrderCard from "@/components/order/OrderCard";
+
 import Logo from "@/components/ui/Logo";
 import { OrderWithProducts } from "@/src/types";
 import useSWR from "swr";

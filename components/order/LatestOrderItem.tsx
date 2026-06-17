@@ -14,15 +14,15 @@ const getStatusColor = (status: string) => {
   return colors[status] || "bg-gray-100 text-gray-800";
 };
 
-const getStatusLabel = (status: string) => {
-  const labels: Record<string, string> = {
-    pending: "Pendiente",
-    completed: "Completado",
-    cancelled: "Cancelado",
-    in_progress: "En Preparación"
-  };
-  return labels[status] || status;
-};
+// const getStatusLabel = (status: string) => {
+//   const labels: Record<string, string> = {
+//     pending: "Pendiente",
+//     completed: "Completado",
+//     cancelled: "Cancelado",
+//     in_progress: "En Preparación"
+//   };
+//   return labels[status] || status;
+// };
 
 const getOrderStatus = (isReady: boolean) => {
   return isReady ? "completed" : "pending";
@@ -30,7 +30,7 @@ const getOrderStatus = (isReady: boolean) => {
 
 export default function LatestOrderItem({ order }: Props) {
   const total = order.total;
-  const statusString = getOrderStatus(order.status);
+  
   const formattedDate = new Date(order.date).toLocaleDateString("es-ES", {
     day: "2-digit",
     month: "2-digit",
